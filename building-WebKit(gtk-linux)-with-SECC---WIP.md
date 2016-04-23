@@ -14,7 +14,7 @@ CC=/path/to/secc/bin/clang CXX=/path/to/secc/bin/clang++ ./update-webkitgtk-libs
 
 NUMBER_OF_PROCESSORS=16 SECC_ADDRESS=192.168.10.6 SECC_CACHE=1 \
 DEBUG=* SECC_LOG=/tmp/secc.log SECC_CMDLINE=1 \
-CC=/path/to/secc/bin/clang CXX=/path/to/open/secc/bin/clang++ ./build-webkit --gtk --release
+CC=/path/to/secc/bin/clang CXX=/path/to/secc/bin/clang++ ./build-webkit --gtk --release
 
 #rm -rf ../../WebKitBuild/Debug/
 #rm -rf /tmp/secc.log
